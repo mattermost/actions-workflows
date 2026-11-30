@@ -124,5 +124,5 @@ jobs:
       - name: ci/artifact-upload
         shell: bash
         run: |
-          aws s3 cp ${{ inputs.artifacts }} s3://${{ inputs.bucket }} --acl public-read --cache-control no-cache
+          aws s3 cp ${{ inputs.artifacts }} s3://${{ inputs.bucket }} --cache-control no-cache
         working-directory: dist
